@@ -7,8 +7,8 @@ mozdevice >= 4.0.0
 mozpower >= 1.0.0
 mozversion >= 1.0
 ../condprofile
-aiohttp==3.7.4.post0
+aiohttp==3.12.14
 https://pypi.pub.build.mozilla.org/pub/arsenic-19.1-py3-none-any.whl
-requests==2.22.0
-pyyaml==5.1.2
+requests==2.32.4
+pyyaml==5.2
 structlog==15.2.0

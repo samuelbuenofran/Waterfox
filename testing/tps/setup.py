@@ -8,7 +8,7 @@ from setuptools import setup, find_packages
 version = "0.6"
 
 deps = [
-    "httplib2 == 0.9.2",
+    "httplib2 == 0.10.3",
     "mozfile >= 1.2",
     "wptserve >= 3.0",
     "mozinfo >= 1.2",
